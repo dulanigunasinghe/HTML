@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+<h1>Student Registration Form </h1>
+<h3>Please enter student details below</h3><hr>
+<table>
+<form>
+    <tr>
+        <td><label for sid >Student ID:</label></td>
+        <td><input type ="number" id="sid" ><br></td>
+    </tr>
+    <tr>
+        <td><label for sname>Student Name:</label></td>
+        <td><input type ="text" id="sname"><br></td>
+    </tr>
+    <tr>
+        <td><label for age>Age:</label></td>
+        <td><input type ="number" id="age"><br></td>
+    </tr>
+    <tr>
+        <td><label for gender>Gender:</label></td>
+        <td>
+            <select id="gender" name="gender">
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+            </select>
+        </td>
+    </tr>
+    <tr>
+        <td><label for course>Course:</label></td>
+        <td><select id="course" name="course">
+            <option value="Software Engineering">Software engineering</option>
+            <option value=Data Science">Data Science</option>
+            <option value="Information Systems">Information Systems</option>
+            </select>
+        </td>
+    </tr>
+    <tr>
+        <td><label for regdate>Registration Date:</label></td>
+        <td><input type ="date" id="regdate"><br></td>
+    </tr>
+    <table>
+        <tr>
+            <td><button>Add Record</button></td>
+            <td><button>Update Record</button>
+            <td><button>Delete Record</button></td></td></tr>
+            <tr><td><button type="Submit">Submit(Save Record)</button></td>
+            <td><button type ="reset">Reset/Clear</button></td>
+            <td><button>View Records</button></td>
+        </tr>
+    </table>
+
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Gender</th>
+                <th>Course</th>
+                <th>Registration Date</th>
+            </tr><br>
+            <tr>
+                <td>No records to display</td>
+            </tr>
+        </table>
+
+    
+
+
+</form>
+</table>
+    
+</body>
+</html>
